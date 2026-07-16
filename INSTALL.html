@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>SEVER CLIENT — Инструкция</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Segoe UI',Arial,sans-serif; background:#0a0012; color:#cc88ff; padding:2rem; max-width:800px; margin:0 auto; line-height:1.7; }
+h1 { color:#aa00ff; text-align:center; font-size:2rem; margin-bottom:0.5rem; text-shadow:0 0 20px rgba(170,0,255,0.4); }
+h2 { color:#00ffe1; margin-top:2rem; border-bottom:1px solid #440088; padding-bottom:0.3rem; }
+h3 { color:#ffaaff; margin-top:1.5rem; }
+.step { background:#0d001a; border:1px solid #440088; border-radius:8px; padding:1.2rem; margin:0.8rem 0; }
+.step:hover { border-color:#aa00ff; box-shadow:0 0 15px rgba(170,0,255,0.2); }
+.num { display:inline-block; background:#aa00ff; color:#fff; width:28px; height:28px; line-height:28px; text-align:center; border-radius:50%; font-weight:700; margin-right:0.8rem; }
+code { background:#1a0033; color:#39ff14; padding:0.2rem 0.5rem; border-radius:3px; font-size:0.9rem; }
+.highlight { color:#39ff14; font-weight:700; }
+.warn { background:#1a0033; border-left:3px solid #ffaa00; padding:0.8rem; margin:0.5rem 0; border-radius:0 4px 4px 0; }
+.footer { text-align:center; margin-top:3rem; color:#442266; font-size:0.85rem; }
+</style>
+</head>
+<body>
+<h1>⚡ SEVER CLIENT v2.0 Beta</h1>
+<p style="text-align:center;color:#8866aa;">Пошаговая инструкция по установке</p>
+
+<h2>📥 Установка через TLauncher Legacy</h2>
+<div class="step"><span class="num">1</span> Скачай архив <code>SeverClient_Beta_v2.zip</code> и распакуй его в любую папку.</div>
+<div class="step"><span class="num">2</span> Открой TLauncher Legacy. В правом верхнем углу нажми <span class="highlight">«Настройки»</span> (шестерёнка).</div>
+<div class="step"><span class="num">3</span> В разделе <span class="highlight">«Версия»</span> выбери <code>fabric-loader-1.20.1</code>.<br>
+<small>Если её нет — создай: нажми «Добавить версию» → выбери Fabric 1.20.1 → установи.</small></div>
+<div class="step"><span class="num">4</span> Нажми <span class="highlight">«Открыть папку игры»</span> → откроется проводник с папкой Minecraft.</div>
+<div class="step"><span class="num">5</span> Перейди в папку <code>mods</code>. Если её нет — создай.</div>
+<div class="step"><span class="num">6</span> Скопируй файл <code>SeverClient-2.0.0.jar</code> из распакованного архива в папку <code>mods</code>.</div>
+<div class="step"><span class="num">7</span> Убедись, что в папке <code>mods</code> есть <span class="highlight">Fabric API 0.88.1+</span>.<br>
+<small>Если нет — скачай с <code>modrinth.com/mod/fabric-api</code> версию для 1.20.1 и положи туда же.</small></div>
+<div class="step"><span class="num">8</span> Вернись в TLauncher, выбери слева профиль <code>fabric-loader-1.20.1</code> и нажми <span class="highlight">«Играть»</span>.</div>
+
+<div class="warn">⚠️ Если Minecraft не запускается — проверь версию Fabric API (нужна 0.88.1+ для 1.20.1) и Java 17+.</div>
+
+<h2>🎮 Управление в игре</h2>
+<table style="width:100%;border-collapse:collapse;margin:1rem 0;">
+<tr style="background:#1a0033;"><td style="padding:0.5rem 1rem;border:1px solid #440088;"><b>Клавиша</b></td><td style="padding:0.5rem 1rem;border:1px solid #440088;"><b>Действие</b></td></tr>
+<tr><td style="padding:0.5rem 1rem;border:1px solid #440088;"><code>Правый Shift</code></td><td style="padding:0.5rem 1rem;border:1px solid #440088;">Открыть меню настроек</td></tr>
+<tr><td style="padding:0.5rem 1rem;border:1px solid #440088;"><code>Z</code> или <code>C</code></td><td style="padding:0.5rem 1rem;border:1px solid #440088;">Плавный зум (удерживать)</td></tr>
+<tr><td style="padding:0.5rem 1rem;border:1px solid #440088;"><code>F6</code></td><td style="padding:0.5rem 1rem;border:1px solid #440088;">Вкл/Выкл HUD</td></tr>
+</table>
+
+<h2>🛠 Настройка через меню</h2>
+<div class="step"><span class="num">1</span> Нажми <code>Правый Shift</code> в игре — откроется киберпанк-меню.</div>
+<div class="step"><span class="num">2</span> Вкладка <b>ВИЗУАЛ</b>: настройки тумана, гаммы, дистанции прорисовки.</div>
+<div class="step"><span class="num">3</span> Вкладка <b>HUD</b>: вкл/выкл Keystrokes, FPS, XYZ, зум, кастомный прицел.</div>
+<div class="step"><span class="num">4</span> Вкладка <b>ЭФФЕКТЫ</b>: вкл/выкл удары, фраги, погоду, тряску, шляпу, круги, луч.</div>
+
+<h2>📁 Файл конфигурации</h2>
+<p>Все настройки автоматически сохраняются в файл <code>severconfig.json</code> в папке игры.<br>
+Ты можешь отредактировать его вручную или распространять готовый пресет.</p>
+
+<p style="text-align:center;margin-top:2rem;color:#39ff14;">✓ SEVER CLIENT готов к использованию!</p>
+<div class="footer">SEVER Tech © 2026</div>
+</body>
+</html>
