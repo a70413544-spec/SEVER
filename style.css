@@ -687,6 +687,14 @@ body {
     border-top: 1px solid rgba(68,0,136,0.15);
 }
 
+.footer-self {
+    text-align: center;
+    color: #553377;
+    font-size: 0.75rem;
+    padding-top: 0.5rem;
+    letter-spacing: 0.05em;
+}
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
     .hero-title { font-size: 2.8rem; }
