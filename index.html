@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEVER CLIENT v2.0 Beta — Киберпанк HUD для Minecraft</title>
+    <meta name="description" content="SEVER CLIENT — неоновый HUD-клиент с 3D-эффектами, кастомным туманом и киберпанк GUI для Minecraft 1.20.1 Fabric.">
+    <link rel="stylesheet" href="site/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="bgCanvas"></canvas>
+    <div id="scanlines"></div>
+
+    <!-- NAV -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <span class="nav-logo">⦿ SEVER</span>
+            <ul class="nav-links">
+                <li><a href="#features">Функции</a></li>
+                <li><a href="#screenshots">Скриншоты</a></li>
+                <li><a href="#buy">Купить</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <span id="downloadCounter" class="nav-counter">0 скачиваний</span>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-content">
+            <div class="hero-badge">v2.0 Beta</div>
+            <h1 class="hero-title">
+                <span class="neon-purple">SEVER</span><br>
+                <span class="neon-cyan">CLIENT</span>
+            </h1>
+            <p class="hero-sub">Твой новый кинематографичный Майнкрафт</p>
+            <p class="hero-desc">Неоновый HUD · 3D-эффекты · Кастомный туман · Киберпанк GUI</p>
+            <div class="hero-price">
+                <span class="price-amount">250</span>
+                <span class="price-cur">₽</span>
+            </div>
+            <a href="#buy" class="btn-glow">ПРИОБРЕСТИ</a>
+            <p class="hero-hint">Разовая покупка — пожизненный доступ</p>
+        </div>
+        <div class="hero-scroll">↓</div>
+    </header>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+        <div class="section-glow"></div>
+        <h2 class="section-title"><span class="title-bracket">[</span> ФУНКЦИИ <span class="title-bracket">]</span></h2>
+        <div class="features-grid">
+            <div class="f-card" data-delay="0">
+                <div class="f-card-border"></div>
+                <div class="f-icon">🎩</div>
+                <h3>Китайская шляпа</h3>
+                <p>3D-конус с неоновой каймой над головой. Покачивается при ходьбе, идеально сидит на персонаже в 3-м лице.</p>
+            </div>
+            <div class="f-card" data-delay="0.1">
+                <div class="f-card-border"></div>
+                <div class="f-icon">◎</div>
+                <h3>Круги при прыжке</h3>
+                <p>Расходящаяся фиолетово-розовая волна под ногами в момент прыжка. Расширяется и затухает за 0.5 секунды.</p>
+            </div>
+            <div class="f-card" data-delay="0.2">
+                <div class="f-card-border"></div>
+                <div class="f-icon">📊</div>
+                <h3>FPS + XYZ</h3>
+                <p>Счётчик кадров с цветовой индикацией (зелёный ≥60, жёлтый ≥30, красный &lt;30) и точные координаты.</p>
+            </div>
+            <div class="f-card" data-delay="0.3">
+                <div class="f-card-border"></div>
+                <div class="f-icon">🌫️</div>
+                <h3>Фиолетовый туман</h3>
+                <p>Неоновый туман с регулировкой плотности и густоты. Мир заливается фиолетовым свечением.</p>
+            </div>
+            <div class="f-card" data-delay="0.4">
+                <div class="f-card-border"></div>
+                <div class="f-icon">⌨️</div>
+                <h3>Keystrokes WASD</h3>
+                <p>Отображение нажатий клавиш WASD, Space, ЛКМ/ПКМ. Подсветка активных клавиш неоновым цветом.</p>
+            </div>
+            <div class="f-card" data-delay="0.5">
+                <div class="f-card-border"></div>
+                <div class="f-icon">🔫</div>
+                <h3>Kill Beam + Эффекты</h3>
+                <p>Неоново-зелёный луч от земли до неба при убийстве. Частицы критических ударов и фейерверк смерти.</p>
+            </div>
+            <div class="f-card" data-delay="0.6">
+                <div class="f-card-border"></div>
+                <div class="f-icon">🔍</div>
+                <h3>Плавный зум</h3>
+                <p>Цифровой зум с плавной интерполяцией. Зажми Z или C — камера плавно наезжает, отпусти — возвращается.</p>
+            </div>
+            <div class="f-card" data-delay="0.7">
+                <div class="f-card-border"></div>
+                <div class="f-icon">🎯</div>
+                <h3>Кастомный прицел</h3>
+                <p>Динамический неоновый прицел с пульсацией. Реагирует на ходьбу и прыжки — сжимается/расширяется.</p>
+            </div>
+            <div class="f-card" data-delay="0.8">
+                <div class="f-card-border"></div>
+                <div class="f-icon">🎨</div>
+                <h3>Киберпанк GUI</h3>
+                <p>Анимированное меню с частицами, сканерами, неоновыми рамками и пульсирующими вкладками.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREENSHOTS -->
+    <section class="screenshots" id="screenshots">
+        <h2 class="section-title"><span class="title-bracket">[</span> СКРИНШОТЫ <span class="title-bracket">]</span></h2>
+        <div class="gallery">
+            <div class="gallery-item">
+                <div class="gallery-img" style="background:linear-gradient(135deg,#2a0044,#0d001a);">
+                    <div class="gallery-preview">
+                        <span class="preview-icon">⌨️</span>
+                        <span>Keystrokes + FPS</span>
+                    </div>
+                </div>
+                <p class="gallery-caption">HUD-оверлей в действии</p>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-img" style="background:linear-gradient(135deg,#002a33,#0d001a);">
+                    <div class="gallery-preview">
+                        <span class="preview-icon">🌫️</span>
+                        <span>Фиолетовый туман</span>
+                    </div>
+                </div>
+                <p class="gallery-caption">Неоновый туман и цвет мира</p>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-img" style="background:linear-gradient(135deg,#330022,#0d001a);">
+                    <div class="gallery-preview">
+                        <span class="preview-icon">🎩</span>
+                        <span>Китайская шляпа</span>
+                    </div>
+                </div>
+                <p class="gallery-caption">3D-конус над головой</p>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-img" style="background:linear-gradient(135deg,#1a3300,#0d001a);">
+                    <div class="gallery-preview">
+                        <span class="preview-icon">◎</span>
+                        <span>Круги при прыжке</span>
+                    </div>
+                </div>
+                <p class="gallery-caption">Неоновая волна под ногами</p>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-img" style="background:linear-gradient(135deg,#002244,#0d001a);">
+                    <div class="gallery-preview">
+                        <span class="preview-icon">🔫</span>
+                        <span>Kill Beam</span>
+                    </div>
+                </div>
+                <p class="gallery-caption">Луч при убийстве</p>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-img" style="background:linear-gradient(135deg,#220033,#0d001a);">
+                    <div class="gallery-preview">
+                        <span class="preview-icon">🎮</span>
+                        <span>Меню настроек</span>
+                    </div>
+                </div>
+                <p class="gallery-caption">Киберпанк GUI с 4 вкладками</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUY -->
+    <section class="buy" id="buy">
+        <div class="section-glow"></div>
+        <h2 class="section-title"><span class="title-bracket">[</span> ПРИОБРЕСТИ <span class="title-bracket">]</span></h2>
+        <div class="buy-card">
+            <div class="buy-card-glow"></div>
+            <div class="buy-header">
+                <span class="buy-plan">SEVER CLIENT</span>
+                <span class="buy-version">v2.0 Beta</span>
+            </div>
+            <div class="buy-price-block">
+                <span class="buy-price">250</span>
+                <span class="buy-currency">₽</span>
+            </div>
+            <ul class="buy-features">
+                <li>✓ Все HUD-функции</li>
+                <li>✓ Все 3D-эффекты</li>
+                <li>✓ Кастомный туман</li>
+                <li>✓ Пожизненные обновления</li>
+                <li>✓ Поддержка 1.20.1 Fabric</li>
+            </ul>
+            <div id="paymentWidget"></div>
+            <div id="paymentStatus" class="payment-status"></div>
+            <button id="mockPayBtn" class="btn-secondary">
+                <span class="btn-icon">💰</span> Оплатить 250 ₽
+                <span class="btn-badge">MOCK</span>
+            </button>
+            <div id="downloadSection" class="download-section hidden">
+                <div class="download-success">
+                    <span class="check-icon">✓</span>
+                    <p>Оплата подтверждена! Скачивание начнётся автоматически...</p>
+                </div>
+                <a href="SeverClient_Beta_v2.zip" class="btn-glow" download>📥 Скачать архив</a>
+                <a href="site/INSTALL.html" class="btn-link" target="_blank">📖 Инструкция по установке</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <h2 class="section-title"><span class="title-bracket">[</span> FAQ <span class="title-bracket">]</span></h2>
+        <div class="faq-list">
+            <div class="faq-item">
+                <div class="faq-q">❓ Как установить?</div>
+                <div class="faq-a">Распакуй архив, положи <code>SeverClient-2.0.0.jar</code> в папку <code>mods</code> TLauncher Legacy. Нужен Fabric 1.20.1 и Fabric API 0.88.1+. Подробнее — в <a href="site/INSTALL.html">инструкции</a>.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">❓ Работает на других лаунчерах?</div>
+                <div class="faq-a">Да, с любым лаунчером, поддерживающим Fabric 1.20.1 (Prism, MultiMC, официальный).</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">❓ Как открыть меню?</div>
+                <div class="faq-a">Нажми <code>Правый Shift</code> в игре. Клавишу можно изменить в настройках.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">❓ Будет ли бан на серверах?</div>
+                <div class="faq-a">Клиент не изменяет пакеты и не даёт преимущества в PvP. Однако: используй на свой страх и риск — некоторые серверы могут детектить моды.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="footer-logo">⦿ SEVER Tech</span>
+                <p>Неоновый HUD-клиент для Minecraft 1.20.1 Fabric.</p>
+            </div>
+            <div class="footer-links">
+                <p>Minecraft — товарный знак Mojang AB.</p>
+                <p>Не аффилировано с Mojang / Microsoft.</p>
+            </div>
+        </div>
+        <div class="footer-copy">SEVER Tech © 2024–2026</div>
+    </footer>
+
+    <script src="site/script.js"></script>
+</body>
+</html>
