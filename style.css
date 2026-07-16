@@ -689,10 +689,11 @@ body {
 
 .footer-self {
     text-align: center;
-    color: #553377;
-    font-size: 0.75rem;
+    color: #aa66dd;
+    font-size: 0.85rem;
     padding-top: 0.5rem;
     letter-spacing: 0.05em;
+    text-shadow: 0 0 8px rgba(170,102,221,0.2);
 }
 
 /* ===== RESPONSIVE ===== */
